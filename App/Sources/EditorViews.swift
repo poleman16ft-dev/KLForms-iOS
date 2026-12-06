@@ -15,7 +15,7 @@ struct TemplateEditorView: View {
     }
 
     var body: some View {
-        Form {
+        SwiftUI.Form {
             Section("Template") {
                 TextField("Template name", text: $t.name)
                 TextField("Project", text: $t.project)

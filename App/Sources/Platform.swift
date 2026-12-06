@@ -190,3 +190,7 @@ extension View {
         self.padding(14).background(Color(.secondarySystemBackground)).clipShape(RoundedRectangle(cornerRadius: 12))
     }
 }
+
+import KLFormsCore
+/// SwiftUI also has a Form; in this app Form means the checklist form.
+typealias Form = KLFormsCore.Form

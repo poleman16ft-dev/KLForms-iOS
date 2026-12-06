@@ -15,7 +15,7 @@ struct SettingsView: View {
     @State private var loaded = false
 
     var body: some View {
-        Form {
+        SwiftUI.Form {
             Section("Your name") {
                 TextField("Name (shown on edits and photos)", text: $name)
             }
