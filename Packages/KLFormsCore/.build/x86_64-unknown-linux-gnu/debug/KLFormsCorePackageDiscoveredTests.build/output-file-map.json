@@ -1,0 +1,17 @@
+{
+  "": {
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/master.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.derived/KLFormsCoreTests.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/KLFormsCoreTests.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/KLFormsCoreTests.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/KLFormsCoreTests~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/KLFormsCoreTests.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.derived/all-discovered-tests.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/all-discovered-tests.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/all-discovered-tests.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/all-discovered-tests~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/all-discovered-tests.swiftdeps"
+  }
+}

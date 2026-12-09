@@ -1,0 +1,95 @@
+{
+  "": {
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/master.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Builtin.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Builtin.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Builtin.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Builtin~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Builtin.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Changelog.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Changelog.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Changelog.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Changelog~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Changelog.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Deflate.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Deflate.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Deflate.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Deflate~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Deflate.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Drive.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Drive.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Drive.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Drive~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Drive.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Logic.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Logic.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Logic.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Logic~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Logic.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Models.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Models.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Models.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Models~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Models.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Prefs.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Prefs.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Prefs.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Prefs~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Prefs.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Report.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Report.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Report.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Report~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Report.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Stamp.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Stamp.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Stamp.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Stamp~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Stamp.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Store.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Store.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Store.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Store~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Store.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Support.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Support.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Support.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Support~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Support.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/TemplateIO.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/TemplateIO.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/TemplateIO.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/TemplateIO~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/TemplateIO.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/TemplateUpdate.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/TemplateUpdate.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/TemplateUpdate.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/TemplateUpdate~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/TemplateUpdate.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Track.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Track.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Track.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Track~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Track.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Weather.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Weather.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Weather.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Weather~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Weather.swiftdeps"
+  }
+}

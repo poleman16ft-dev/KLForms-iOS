@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.build/master.swiftdeps"
+  },
+  "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.derived/runner.swift": {
+    "dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.build/runner.d",
+    "object": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.build/runner.swift.o",
+    "swiftmodule": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.build/runner.swiftdeps"
+  }
+}

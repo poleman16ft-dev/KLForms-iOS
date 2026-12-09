@@ -1,0 +1,922 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.xctest",
+      "packagePath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore",
+      "productName" : "KLFormsCorePackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+    "KLFormsCorePackageDiscoveredTests"
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.KLFormsCore-x86_64-unknown-linux-gnu-debug.module" : {
+      "executable" : "/tmp/sw/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "fileList" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/sources",
+      "importPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Builtin.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Changelog.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Deflate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Drive.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Logic.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Models.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Prefs.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Report.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Stamp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Store.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Support.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/TemplateIO.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/TemplateUpdate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Track.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Weather.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/swift-version-2DDE8E85FA37C9F3.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "KLFormsCore",
+      "moduleOutputPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules/KLFormsCore.swiftmodule",
+      "objects" : [
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Builtin.swift.o",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Changelog.swift.o",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Deflate.swift.o",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Drive.swift.o",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Logic.swift.o",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Models.swift.o",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Prefs.swift.o",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Report.swift.o",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Stamp.swift.o",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Store.swift.o",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Support.swift.o",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/TemplateIO.swift.o",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/TemplateUpdate.swift.o",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Track.swift.o",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Weather.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j2",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-g",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "klformscore",
+        "-Xcc",
+        "-fno-omit-frame-pointer"
+      ],
+      "outputFileMapPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Builtin.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Changelog.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Deflate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Drive.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Logic.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Models.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Prefs.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Report.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Stamp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Store.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Support.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/TemplateIO.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/TemplateUpdate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Track.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Weather.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules/KLFormsCore.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Builtin.swift",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Changelog.swift",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Deflate.swift",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Drive.swift",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Logic.swift",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Models.swift",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Prefs.swift",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Report.swift",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Stamp.swift",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Store.swift",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Support.swift",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/TemplateIO.swift",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/TemplateUpdate.swift",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Track.swift",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Weather.swift"
+      ],
+      "tempsPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.KLFormsCorePackageDiscoveredTests-x86_64-unknown-linux-gnu-debug.module" : {
+      "executable" : "/tmp/sw/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "fileList" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/sources",
+      "importPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.derived/KLFormsCoreTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.derived/all-discovered-tests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/swift-version-2DDE8E85FA37C9F3.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules/KLFormsCoreTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "KLFormsCorePackageDiscoveredTests",
+      "moduleOutputPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules/KLFormsCorePackageDiscoveredTests.swiftmodule",
+      "objects" : [
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/KLFormsCoreTests.swift.o",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/all-discovered-tests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j2",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-g",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "klformscore",
+        "-Xcc",
+        "-fno-omit-frame-pointer"
+      ],
+      "outputFileMapPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/KLFormsCoreTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/all-discovered-tests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules/KLFormsCorePackageDiscoveredTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.derived/KLFormsCoreTests.swift",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.derived/all-discovered-tests.swift"
+      ],
+      "tempsPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.KLFormsCorePackageTests-x86_64-unknown-linux-gnu-debug.module" : {
+      "executable" : "/tmp/sw/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "fileList" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.build/sources",
+      "importPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/swift-version-2DDE8E85FA37C9F3.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules/KLFormsCoreTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules/KLFormsCorePackageDiscoveredTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "KLFormsCorePackageTests",
+      "moduleOutputPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules/KLFormsCorePackageTests.swiftmodule",
+      "objects" : [
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j2",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-g",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "klformscore",
+        "-Xcc",
+        "-fno-omit-frame-pointer"
+      ],
+      "outputFileMapPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules/KLFormsCorePackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.KLFormsCoreTests-x86_64-unknown-linux-gnu-debug.module" : {
+      "executable" : "/tmp/sw/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "fileList" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCoreTests.build/sources",
+      "importPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Tests/KLFormsCoreTests/CoreTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/swift-version-2DDE8E85FA37C9F3.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules/KLFormsCore.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCoreTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "KLFormsCoreTests",
+      "moduleOutputPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules/KLFormsCoreTests.swiftmodule",
+      "objects" : [
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCoreTests.build/CoreTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j2",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-g",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "klformscore",
+        "-Xcc",
+        "-fno-omit-frame-pointer"
+      ],
+      "outputFileMapPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCoreTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCoreTests.build/CoreTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules/KLFormsCoreTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/home/claude/KLForms-iOS/Packages/KLFormsCore/Tests/KLFormsCoreTests/CoreTests.swift"
+      ],
+      "tempsPath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCoreTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "KLFormsCore" : [
+      "/tmp/sw/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "-module-name",
+      "KLFormsCore",
+      "-package-name",
+      "klformscore",
+      "-incremental",
+      "-c",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Builtin.swift",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Changelog.swift",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Deflate.swift",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Drive.swift",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Logic.swift",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Models.swift",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Prefs.swift",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Report.swift",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Stamp.swift",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Store.swift",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Support.swift",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/TemplateIO.swift",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/TemplateUpdate.swift",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Track.swift",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Weather.swift",
+      "-I",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "-target",
+      "x86_64-unknown-linux-gnu",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j2",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-g",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "klformscore",
+      "-Xcc",
+      "-fno-omit-frame-pointer",
+      "-driver-use-frontend-path",
+      "/tmp/sw/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc"
+    ],
+    "KLFormsCorePackageDiscoveredTests" : [
+      "/tmp/sw/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "-module-name",
+      "KLFormsCorePackageDiscoveredTests",
+      "-package-name",
+      "klformscore",
+      "-incremental",
+      "-c",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.derived/KLFormsCoreTests.swift",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.derived/all-discovered-tests.swift",
+      "-I",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "-target",
+      "x86_64-unknown-linux-gnu",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j2",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-g",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "klformscore",
+      "-Xcc",
+      "-fno-omit-frame-pointer",
+      "-driver-use-frontend-path",
+      "/tmp/sw/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc"
+    ],
+    "KLFormsCorePackageTests" : [
+      "/tmp/sw/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "-module-name",
+      "KLFormsCorePackageTests",
+      "-package-name",
+      "klformscore",
+      "-incremental",
+      "-c",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.derived/runner.swift",
+      "-I",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "-target",
+      "x86_64-unknown-linux-gnu",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j2",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-g",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "klformscore",
+      "-Xcc",
+      "-fno-omit-frame-pointer",
+      "-driver-use-frontend-path",
+      "/tmp/sw/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc"
+    ],
+    "KLFormsCoreTests" : [
+      "/tmp/sw/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc",
+      "-module-name",
+      "KLFormsCoreTests",
+      "-package-name",
+      "klformscore",
+      "-incremental",
+      "-c",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/Tests/KLFormsCoreTests/CoreTests.swift",
+      "-I",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "-target",
+      "x86_64-unknown-linux-gnu",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j2",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-g",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "klformscore",
+      "-Xcc",
+      "-fno-omit-frame-pointer",
+      "-driver-use-frontend-path",
+      "/tmp/sw/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "KLFormsCore" : [
+
+    ],
+    "KLFormsCorePackageDiscoveredTests" : [
+      "KLFormsCoreTests",
+      "KLFormsCore"
+    ],
+    "KLFormsCorePackageTests" : [
+      "KLFormsCorePackageDiscoveredTests",
+      "KLFormsCoreTests",
+      "KLFormsCore"
+    ],
+    "KLFormsCoreTests" : [
+      "KLFormsCore"
+    ]
+  },
+  "testDiscoveryCommands" : {
+    "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.derived/all-discovered-tests.swift" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCoreTests.build/CoreTests.swift.o"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.derived/KLFormsCoreTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.derived/all-discovered-tests.swift"
+        }
+      ]
+    }
+  },
+  "testEntryPointCommands" : {
+    "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.derived/runner.swift" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/Modules/KLFormsCorePackageDiscoveredTests.swiftmodule"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "writeCommands" : {
+    "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Builtin.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Changelog.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Deflate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Drive.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Logic.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Models.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Prefs.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Report.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Stamp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Store.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Support.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/TemplateIO.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/TemplateUpdate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Track.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Sources/KLFormsCore/Weather.swift"
+        }
+      ],
+      "outputFilePath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/sources"
+    },
+    "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.derived/KLFormsCoreTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.derived/all-discovered-tests.swift"
+        }
+      ],
+      "outputFilePath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/sources"
+    },
+    "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.build/sources"
+    },
+    "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Builtin.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Changelog.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Deflate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Drive.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/KLFormsCore.swiftmodule.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Logic.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Models.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Prefs.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Report.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Stamp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Store.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Support.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/TemplateIO.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/TemplateUpdate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Track.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCore.build/Weather.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/KLFormsCorePackageDiscoveredTests.swiftmodule.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/KLFormsCoreTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageDiscoveredTests.build/all-discovered-tests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.build/KLFormsCorePackageTests.swiftmodule.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCoreTests.build/CoreTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCoreTests.build/KLFormsCoreTests.swiftmodule.o"
+        }
+      ],
+      "outputFilePath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCorePackageTests.product/Objects.LinkFileList"
+    },
+    "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCoreTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/Tests/KLFormsCoreTests/CoreTests.swift"
+        }
+      ],
+      "outputFilePath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/KLFormsCoreTests.build/sources"
+    },
+    "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/swift-version-2DDE8E85FA37C9F3.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/tmp/sw/swift-6.0.3-RELEASE-ubuntu24.04/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/home/claude/KLForms-iOS/Packages/KLFormsCore/.build/x86_64-unknown-linux-gnu/debug/swift-version-2DDE8E85FA37C9F3.txt"
+    }
+  }
+}
