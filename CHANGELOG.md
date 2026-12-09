@@ -1,5 +1,8 @@
 # Changelog
 
+## v4.19.1 — 2026-12-08 19:10 CT
+- Add photo now asks the camera for the **back lens**, so it opens the normal way instead of selfie mode (Android and iPhone). Some Android camera apps may still use their own last-used lens; if yours does, pick the camera app in Settings.
+
 ## v4.19.0 — 2026-12-03 20:20 CT
 - iPhone: first iOS version of KL Forms (Swift/SwiftUI), same version number and same features where iOS allows. See PORTING.md for what is not available on iPhone.
 - Templates list: new **QR code** button next to Share file / Copy code. Scan it in the app or with the phone camera to add the template. Help text on the QR screen. Too-big templates still use Share file.

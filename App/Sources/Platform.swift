@@ -101,6 +101,7 @@ struct CameraPicker: UIViewControllerRepresentable {
     func makeUIViewController(context: Context) -> UIImagePickerController {
         let p = UIImagePickerController()
         p.sourceType = UIImagePickerController.isSourceTypeAvailable(.camera) ? .camera : .photoLibrary
+        if p.sourceType == .camera { p.cameraCaptureMode = .photo; p.cameraDevice = .rear }
         p.delegate = context.coordinator
         return p
     }
