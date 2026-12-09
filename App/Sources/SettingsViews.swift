@@ -32,7 +32,7 @@ struct SettingsView: View {
                 Toggle("Date and time", isOn: $stamp.dt); Toggle("GPS", isOn: $stamp.gps)
                 Toggle("Project", isOn: $stamp.proj); Toggle("Location", isOn: $stamp.loc)
                 Toggle("Form title", isOn: $stamp.form); Toggle("My name", isOn: $stamp.by)
-                Picker("Date source", selection: $stamp.dsrc) { Text("Form date").tag("form"); Text("Now").tag("now"); Text("Custom").tag("custom") }
+                Picker("Date source", selection: $stamp.dsrc) { Text("Today, when the photo is taken").tag("now"); Text("Form date (if filled in)").tag("form") }
                 if stamp.dsrc == "custom" { TextField("Custom date text", text: $stamp.custom) }
                 Picker("Size", selection: $stamp.size) { Text("S").tag("S"); Text("M").tag("M"); Text("L").tag("L") }.pickerStyle(.segmented)
                 Picker("Position", selection: $stamp.pos) { Text("Top left").tag("tl"); Text("Top right").tag("tr"); Text("Bottom left").tag("bl"); Text("Bottom right").tag("br") }

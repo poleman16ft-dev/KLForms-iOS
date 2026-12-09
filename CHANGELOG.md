@@ -1,5 +1,8 @@
 # Changelog
 
+## v4.19.2 — 2026-12-09 15:40 CT
+- Photo text now uses **today's date and time** (when the photo is taken) and your **current GPS position** by default. Before, it used the date typed in the form, which could be an old date. If you had chosen the form date, it is switched to today's date once; you can pick the form date again in Settings, Text on photos. A GPS position older than one minute is no longer reused.
+
 ## v4.19.1 — 2026-12-08 19:10 CT
 - Add photo now asks the camera for the **back lens**, so it opens the normal way instead of selfie mode (Android and iPhone). Some Android camera apps may still use their own last-used lens; if yours does, pick the camera app in Settings.
 

@@ -85,7 +85,7 @@ final class CoreTests: XCTestCase {
         f.items["a"]!.ans = "Yes"; f.items["a"]!.ansAt = "2026-12-06 10:00:00"; f.items["a"]!.ansBy = "Lou"
         f.items["a"]!.note = "ok"
         let r = Report.text(f, preparedBy: "Lou", now: "2026-12-06 10:05")
-        XCTAssertTrue(r.hasPrefix("SAMPLE\nGenerated 2026-12-06 10:05 (app v4.19.1)\nPrepared by Lou\nSummary: 1 Yes, 0 No, 4 unanswered, 1 note(s), 0 photo(s)"))
+        XCTAssertTrue(r.hasPrefix("SAMPLE\nGenerated 2026-12-06 10:05 (app v4.19.2)\nPrepared by Lou\nSummary: 1 Yes, 0 No, 4 unanswered, 1 note(s), 0 photo(s)"))
         XCTAssertTrue(r.contains("1.1 One?\n   Answer: Yes [2026-12-06 10:00:00 by Lou]\n   Note: ok"))
         XCTAssertTrue(r.contains("1.4 Four?\n   Response: (none)"))
         XCTAssertTrue(r.contains("Location: Yard"))
@@ -222,7 +222,10 @@ final class CoreTests: XCTestCase {
         let p = MemoryPrefs()
         XCTAssertEqual(StampConfig.load(p), StampConfig())
         var c = StampConfig(); c.on = false; c.size = "L"; c.save(p)
-        XCTAssertEqual(StampConfig.load(p).size, "L"); XCTAssertTrue(p.get("kl_stamp")!.contains("\"dsrc\":\"form\""))
+        XCTAssertEqual(StampConfig.load(p).size, "L"); XCTAssertTrue(p.get("kl_stamp")!.contains("\"dsrc\":\"now\""))
+        let q = MemoryPrefs(); q.set("kl_stamp", "{\"dsrc\":\"form\",\"size\":\"S\"}")
+        XCTAssertEqual(StampConfig.load(q).dsrc, "now"); XCTAssertEqual(StampConfig.load(q).size, "S")
+        var f2 = StampConfig.load(q); f2.dsrc = "form"; f2.save(q); XCTAssertEqual(StampConfig.load(q).dsrc, "form")
         var w = WatermarkConfig(); w.op = 70; w.save(p); XCTAssertEqual(WatermarkConfig.load(p).op, 70)
         XCTAssertEqual(Keys.pf("f1"), "kl_pf_f1"); XCTAssertEqual(Keys.gss("f1"), "kl_gss_f1")
         XCTAssertEqual(Report.preparedBy(name: "Lou", role: "", company: "KL", email: "", phone: ""), "Lou · KL")

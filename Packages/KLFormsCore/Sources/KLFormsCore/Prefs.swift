@@ -24,7 +24,7 @@ public enum Keys {
 /// "Text on photos" settings (kl_stamp).
 public struct StampConfig: Codable, Equatable {
     public var on = true, dt = true, gps = true, proj = true, loc = true, form = false, by = false
-    public var dsrc = "form", custom = "", size = "M", pos = "br"
+    public var dsrc = "now", custom = "", size = "M", pos = "br"
     public init() {}
     enum CodingKeys: String, CodingKey { case on, dt, dsrc, gps, proj, loc, form, by, custom, size, pos }
     public init(from d: Decoder) throws {
@@ -32,10 +32,13 @@ public struct StampConfig: Codable, Equatable {
         func b(_ k: CodingKeys, _ def: Bool) -> Bool { (try? c.decode(Bool.self, forKey: k)) ?? def }
         func s(_ k: CodingKeys, _ def: String) -> String { (try? c.decode(String.self, forKey: k)) ?? def }
         on = b(.on, true); dt = b(.dt, true); gps = b(.gps, true); proj = b(.proj, true); loc = b(.loc, true); form = b(.form, false); by = b(.by, false)
-        dsrc = s(.dsrc, "form"); custom = s(.custom, ""); size = s(.size, "M"); pos = s(.pos, "br")
+        dsrc = s(.dsrc, "now"); custom = s(.custom, ""); size = s(.size, "M"); pos = s(.pos, "br")
     }
     public static func load(_ p: PrefStore) -> StampConfig {
-        guard let s = p.get(Keys.stamp), let d = s.data(using: .utf8), let c = try? JSONDecoder().decode(StampConfig.self, from: d) else { return StampConfig() }
+        guard let s = p.get(Keys.stamp), let d = s.data(using: .utf8), var c = try? JSONDecoder().decode(StampConfig.self, from: d) else {
+            p.set("kl_stmig", "2"); return StampConfig() }
+        // v4.19.2: the photo text uses today's date by default; a saved "form date" choice is switched once.
+        if p.get("kl_stmig") != "2" { if c.dsrc == "form" { c.dsrc = "now"; c.save(p) }; p.set("kl_stmig", "2") }
         return c
     }
     public func save(_ p: PrefStore) { p.set(Keys.stamp, jsonString(self)) }
