@@ -1,5 +1,8 @@
 # Changelog
 
+## v4.19.3 — 2026-12-09 16:10 CT
+- New **KL Forms logo** (gold crown over blue FORMS letters) on the home screen and the top bar, and as the **app icon** (Android and iPhone).
+
 ## v4.19.2 — 2026-12-09 15:40 CT
 - Photo text now uses **today's date and time** (when the photo is taken) and your **current GPS position** by default. Before, it used the date typed in the form, which could be an old date. If you had chosen the form date, it is switched to today's date once; you can pick the form date again in Settings, Text on photos. A GPS position older than one minute is no longer reused.
 
@@ -7,7 +10,6 @@
 - Add photo now asks the camera for the **back lens**, so it opens the normal way instead of selfie mode (Android and iPhone). Some Android camera apps may still use their own last-used lens; if yours does, pick the camera app in Settings.
 
 ## v4.19.0 — 2026-12-03 20:20 CT
-- iPhone: first iOS version of KL Forms (Swift/SwiftUI), same version number and same features where iOS allows. See PORTING.md for what is not available on iPhone.
 - Templates list: new **QR code** button next to Share file / Copy code. Scan it in the app or with the phone camera to add the template. Help text on the QR screen. Too-big templates still use Share file.
 
 ## v4.18.0 — 2026-12-03

@@ -24,8 +24,7 @@ struct HomeView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
                 HStack(spacing: 10) {
-                    Image("KLLogo").resizable().frame(width: 38, height: 38)
-                    Text("KL Forms").font(.title2.bold())
+                    Image("KLLogo").resizable().scaledToFit().frame(height: 44).accessibilityLabel("KL Forms")
                     Spacer()
                     Button { showSettings = true } label: { Label("Settings", systemImage: "gearshape") }.buttonStyle(.bordered)
                 }
