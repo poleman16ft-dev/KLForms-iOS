@@ -11,7 +11,7 @@ struct RootView: View {
             }
             if let t = m.toastText {
                 Text(t).font(.callout).foregroundColor(.white).padding(.horizontal, 16).padding(.vertical, 10)
-                    .background(Color.black.opacity(0.85)).clipShape(Capsule()).padding(.bottom, 24).transition(.opacity)
+                    .background(Color.black.opacity(0.85)).clipShape(Capsule()).padding(.bottom, 70).transition(.opacity)
             }
         }
         .animation(.easeInOut(duration: 0.2), value: m.toastText)
