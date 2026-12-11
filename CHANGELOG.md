@@ -1,7 +1,7 @@
 # Changelog
 
 ## v4.19.5 — 2026-12-10 22:10 CT
-- Pop-up messages (like "Adding photo...") now show **higher on the screen**, so the phone's bottom bar no longer covers them.
+- Pop-up messages (like "Adding photo...") now show **higher on the screen**, so the phone's bottom bar no longer covers them, and taps go through them to the buttons underneath.
 
 ## v4.19.4 — 2026-12-10 20:40 CT
 - Reports now start with a **Notes summary**: every note from the form listed in one place with its item number (on-screen report, PDF and text report).
