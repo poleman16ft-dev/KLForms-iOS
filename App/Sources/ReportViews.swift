@@ -78,6 +78,12 @@ enum PDFBuilder {
             let st = Report.stats(f)
             draw("Summary: \(st.yes) Yes, \(st.no) No, \(st.unanswered) unanswered, \(st.notes) note(s), \(st.photos) photo(s)", 10, color: .darkGray)
             y += 6
+            let nl = Report.notesList(f)
+            if !nl.isEmpty {
+                draw("Notes summary (\(nl.count))", 13, bold: true, color: UIColor(red: 0.12, green: 0.23, blue: 0.37, alpha: 1))
+                for n in nl { draw("\(n.num)  \(Report.ntShort(n.t))", 9, bold: true, color: .darkGray); draw(n.note, 10, indent: 14) }
+                y += 6
+            }
             for (k, v) in Report.infoRows(f) where k != "Included references" { draw("\(k): \(v.isEmpty ? "-" : v)") }
             for b in wxAt(f.tpl, 0) { draw(Report.wxText(f, b), 9, color: .darkGray) }
             y += 6

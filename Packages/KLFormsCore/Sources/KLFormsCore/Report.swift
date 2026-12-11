@@ -39,6 +39,19 @@ public enum Report {
         return "\(b.title.isEmpty ? "Weather" : b.title) (rain \(d.rain) in): \(cells)"
     }
 
+    /// Every note on the form, in item order (skipped items left out), for the Notes summary.
+    public static func notesList(_ f: Form) -> [(num: String, t: String, note: String)] {
+        let hid = hiddenFor(f.tpl, f.items)
+        var o: [(num: String, t: String, note: String)] = []
+        for s in numbered(f.tpl) { for it in s.items {
+            guard hid[it.id] == nil, let d = f.items[it.id] else { continue }
+            let n = d.note.trimmingCharacters(in: .whitespacesAndNewlines)
+            if !n.isEmpty { o.append((it.num, it.t, n)) }
+        } }
+        return o
+    }
+    public static func ntShort(_ t: String) -> String { t.count > 90 ? String(t.prefix(87)) + "..." : t }
+
     /// Plain text report, same layout as the Android copy-text version.
     public static func text(_ f: Form, version: String = KLVersion.name, preparedBy pb: String = "", folderURL: String = "", now: String = stamp()) -> String {
         let st = stats(f)
@@ -46,6 +59,8 @@ public enum Report {
         var L: [String] = [f.title.uppercased(),
                            "Generated \(now) (app v\(version))" + (pb.isEmpty ? "" : "\nPrepared by \(pb)"),
                            "Summary: \(st.yes) Yes, \(st.no) No, " + (st.na > 0 ? "\(st.na) N/A, " : "") + "\(st.unanswered) unanswered, \(st.notes) note(s), \(st.photos) photo(s)", ""]
+        let nl = notesList(f)
+        if !nl.isEmpty { L.append("NOTES SUMMARY (\(nl.count))"); for n in nl { L.append("\(n.num) \(ntShort(n.t)): \(n.note)") }; L.append("") }
         for r in infoRows(f) where r.0 != "Included references" { L.append("\(r.0): \(r.1.isEmpty ? "-" : r.1)") }
         for b in wxAt(f.tpl, 0) { L.append(wxText(f, b)) }
         L.append("")

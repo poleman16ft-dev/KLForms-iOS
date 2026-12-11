@@ -1,7 +1,11 @@
 # Changelog
 
+## v4.19.4 — 2026-12-10 20:40 CT
+- Reports now start with a **Notes summary**: every note from the form listed in one place with its item number (on-screen report, PDF and text report).
+
 ## v4.19.3 — 2026-12-09 16:10 CT
 - New **KL Forms logo** (gold crown over blue FORMS letters) on the home screen and the top bar, and as the **app icon** (Android and iPhone).
+- Photos taken with Add photo are now kept in your gallery in a **KL Forms** folder (before: BV). New **Settings, Photo save location** lets you pick DCIM or Pictures and the folder name (Android).
 
 ## v4.19.2 — 2026-12-09 15:40 CT
 - Photo text now uses **today's date and time** (when the photo is taken) and your **current GPS position** by default. Before, it used the date typed in the form, which could be an old date. If you had chosen the form date, it is switched to today's date once; you can pick the form date again in Settings, Text on photos. A GPS position older than one minute is no longer reused.
