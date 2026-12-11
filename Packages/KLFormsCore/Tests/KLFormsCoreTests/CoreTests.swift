@@ -84,7 +84,7 @@ final class CoreTests: XCTestCase {
         var f = newForm(sample())
         f.items["a"]!.note = "Cracked lead"
         let r = Report.text(f)
-        XCTAssertTrue(r.contains("NOTES SUMMARY (1)\n1.1 One?: Cracked lead"))
+        XCTAssertTrue(r.contains("NOTES SUMMARY (1)\n- Cracked lead"))
         f.items["a"]!.note = ""
         XCTAssertFalse(Report.text(f).contains("NOTES SUMMARY"))
     }
@@ -94,7 +94,7 @@ final class CoreTests: XCTestCase {
         f.items["a"]!.ans = "Yes"; f.items["a"]!.ansAt = "2026-12-06 10:00:00"; f.items["a"]!.ansBy = "Lou"
         f.items["a"]!.note = "ok"
         let r = Report.text(f, preparedBy: "Lou", now: "2026-12-06 10:05")
-        XCTAssertTrue(r.hasPrefix("SAMPLE\nGenerated 2026-12-06 10:05 (app v4.19.5)\nPrepared by Lou\nSummary: 1 Yes, 0 No, 4 unanswered, 1 note(s), 0 photo(s)"))
+        XCTAssertTrue(r.hasPrefix("SAMPLE\nGenerated 2026-12-06 10:05 (app v4.19.6)\nPrepared by Lou\nSummary: 1 Yes, 0 No, 4 unanswered, 1 note(s), 0 photo(s)"))
         XCTAssertTrue(r.contains("1.1 One?\n   Answer: Yes [2026-12-06 10:00:00 by Lou]\n   Note: ok"))
         XCTAssertTrue(r.contains("1.4 Four?\n   Response: (none)"))
         XCTAssertTrue(r.contains("Location: Yard"))

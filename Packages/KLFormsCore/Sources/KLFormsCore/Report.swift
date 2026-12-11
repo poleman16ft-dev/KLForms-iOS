@@ -60,7 +60,7 @@ public enum Report {
                            "Generated \(now) (app v\(version))" + (pb.isEmpty ? "" : "\nPrepared by \(pb)"),
                            "Summary: \(st.yes) Yes, \(st.no) No, " + (st.na > 0 ? "\(st.na) N/A, " : "") + "\(st.unanswered) unanswered, \(st.notes) note(s), \(st.photos) photo(s)", ""]
         let nl = notesList(f)
-        if !nl.isEmpty { L.append("NOTES SUMMARY (\(nl.count))"); for n in nl { L.append("\(n.num) \(ntShort(n.t)): \(n.note)") }; L.append("") }
+        if !nl.isEmpty { L.append("NOTES SUMMARY (\(nl.count))"); for n in nl { L.append("- \(n.note)") }; L.append("") }
         for r in infoRows(f) where r.0 != "Included references" { L.append("\(r.0): \(r.1.isEmpty ? "-" : r.1)") }
         for b in wxAt(f.tpl, 0) { L.append(wxText(f, b)) }
         L.append("")

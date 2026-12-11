@@ -2,7 +2,7 @@ import Foundation
 
 /// The version both apps share. Bump with the Android app.
 public enum KLVersion {
-    public static let name = "4.19.5"
+    public static let name = "4.19.6"
     public static let code = 419000
 }
 

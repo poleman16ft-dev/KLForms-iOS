@@ -1,5 +1,8 @@
 # Changelog
 
+## v4.19.6 — 2026-12-10 22:30 CT
+- The **Notes summary** now shows just the notes, without the question or item number.
+
 ## v4.19.5 — 2026-12-10 22:10 CT
 - Pop-up messages (like "Adding photo...") now show **higher on the screen**, so the phone's bottom bar no longer covers them, and taps go through them to the buttons underneath.
 

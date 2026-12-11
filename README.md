@@ -1,4 +1,4 @@
-# KL Forms v4.19.5
+# KL Forms v4.19.6
 
 KL Forms for iPhone: the same app as the Android version (repo poleman16ft-dev/KLForms), written in Swift/SwiftUI.
 Same version numbers, same data format; every change is made in both apps.

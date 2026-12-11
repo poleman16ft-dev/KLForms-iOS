@@ -81,7 +81,7 @@ enum PDFBuilder {
             let nl = Report.notesList(f)
             if !nl.isEmpty {
                 draw("Notes summary (\(nl.count))", 13, bold: true, color: UIColor(red: 0.12, green: 0.23, blue: 0.37, alpha: 1))
-                for n in nl { draw("\(n.num)  \(Report.ntShort(n.t))", 9, bold: true, color: .darkGray); draw(n.note, 10, indent: 14) }
+                for n in nl { draw("\u{2022}  " + n.note, 10, indent: 4) }
                 y += 6
             }
             for (k, v) in Report.infoRows(f) where k != "Included references" { draw("\(k): \(v.isEmpty ? "-" : v)") }
