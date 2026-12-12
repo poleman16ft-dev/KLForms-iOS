@@ -1,5 +1,8 @@
 # Changelog
 
+## v4.19.8 — 2026-12-11 19:40 CT
+- The **Notes summary** now starts with the form's **location** (the Location field), shown at the top without a label.
+
 ## v4.19.7 — 2026-12-11 19:10 CT
 - New **KL Forms logo and app icon** (gold crown over glowing blue "Forms"), on the home screen, top bar and as the app icon (Android and iPhone).
 

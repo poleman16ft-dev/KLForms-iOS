@@ -50,6 +50,10 @@ public enum Report {
         } }
         return o
     }
+    /// The form's Location field (shown first in the Notes summary), or "".
+    public static func locVal(_ f: Form) -> String {
+        infoRows(f).first { $0.0.trimmingCharacters(in: .whitespaces).lowercased() == "location" && !$0.1.trimmingCharacters(in: .whitespaces).isEmpty }?.1.trimmingCharacters(in: .whitespaces) ?? ""
+    }
     public static func ntShort(_ t: String) -> String { t.count > 90 ? String(t.prefix(87)) + "..." : t }
 
     /// Plain text report, same layout as the Android copy-text version.
@@ -60,7 +64,7 @@ public enum Report {
                            "Generated \(now) (app v\(version))" + (pb.isEmpty ? "" : "\nPrepared by \(pb)"),
                            "Summary: \(st.yes) Yes, \(st.no) No, " + (st.na > 0 ? "\(st.na) N/A, " : "") + "\(st.unanswered) unanswered, \(st.notes) note(s), \(st.photos) photo(s)", ""]
         let nl = notesList(f)
-        if !nl.isEmpty { L.append("NOTES SUMMARY (\(nl.count))"); for n in nl { L.append("- \(n.note)") }; L.append("") }
+        if !nl.isEmpty { L.append("NOTES SUMMARY (\(nl.count))"); if !locVal(f).isEmpty { L.append(locVal(f)) }; for n in nl { L.append("- \(n.note)") }; L.append("") }
         for r in infoRows(f) where r.0 != "Included references" { L.append("\(r.0): \(r.1.isEmpty ? "-" : r.1)") }
         for b in wxAt(f.tpl, 0) { L.append(wxText(f, b)) }
         L.append("")

@@ -81,6 +81,7 @@ enum PDFBuilder {
             let nl = Report.notesList(f)
             if !nl.isEmpty {
                 draw("Notes summary (\(nl.count))", 13, bold: true, color: UIColor(red: 0.12, green: 0.23, blue: 0.37, alpha: 1))
+                if !Report.locVal(f).isEmpty { draw(Report.locVal(f), 10.5, bold: true, indent: 4) }
                 for n in nl { draw("\u{2022}  " + n.note, 10, indent: 4) }
                 y += 6
             }
