@@ -1,5 +1,8 @@
 # Changelog
 
+## v4.19.7 — 2026-12-11 19:10 CT
+- New **KL Forms logo and app icon** (gold crown over glowing blue "Forms"), on the home screen, top bar and as the app icon (Android and iPhone).
+
 ## v4.19.6 — 2026-12-10 22:30 CT
 - The **Notes summary** now shows just the notes, without the question or item number.
 
