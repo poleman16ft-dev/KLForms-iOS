@@ -2,7 +2,7 @@ import Foundation
 
 /// The version both apps share. Bump with the Android app.
 public enum KLVersion {
-    public static let name = "4.19.8"
+    public static let name = "4.20.0"
     public static let code = 419000
 }
 
@@ -160,10 +160,12 @@ public struct Photo: Codable, Equatable, Identifiable {
     public var ts: String
     public var by: String
     public var loc: String
+    public var desc: String = ""     // description shown under the picture
+    public var dnote: String = ""    // the line this description added to the item's note
     public init(id: String = "p" + rnd(), data: String, w: Int = 0, h: Int = 0, ts: String = "", by: String = "", loc: String = "") {
         self.id = id; self.data = data; self.w = w; self.h = h; self.ts = ts; self.by = by; self.loc = loc
     }
-    enum CodingKeys: String, CodingKey { case id, data, w, h, ts, by, loc }
+    enum CodingKeys: String, CodingKey { case id, data, w, h, ts, by, loc, desc, dnote }
     public init(from d: Decoder) throws {
         let c = try d.container(keyedBy: CodingKeys.self)
         id = (try? c.decode(String.self, forKey: .id)) ?? "p" + rnd()
@@ -173,6 +175,8 @@ public struct Photo: Codable, Equatable, Identifiable {
         ts = (try? c.decode(String.self, forKey: .ts)) ?? ""
         by = (try? c.decode(String.self, forKey: .by)) ?? ""
         loc = (try? c.decode(String.self, forKey: .loc)) ?? ""
+        desc = (try? c.decode(String.self, forKey: .desc)) ?? ""
+        dnote = (try? c.decode(String.self, forKey: .dnote)) ?? ""
     }
 }
 
@@ -185,6 +189,34 @@ public struct ItemData: Codable, Equatable {
     public var noteBy: String = ""
     public var photos: [Photo] = []
     public init() {}
+    public static let descMax = 600
+    static func descLine(_ v: String) -> String {
+        let t = v.split(whereSeparator: { $0.isWhitespace }).joined(separator: " ")
+        return t.isEmpty ? "" : "\u{1F4F7} " + t
+    }
+    /// Set a photo's description and mirror it as one line at the end of the note.
+    public mutating func setPhotoDesc(_ photoId: String, _ value: String) {
+        guard let i = photos.firstIndex(where: { $0.id == photoId }) else { return }
+        let old = photos[i].dnote, nw = ItemData.descLine(value)
+        var L = note.components(separatedBy: "\n")
+        if !old.isEmpty, let k = L.firstIndex(of: old) {
+            if nw.isEmpty { L.remove(at: k) } else { L[k] = nw }
+        } else if !nw.isEmpty {
+            while let last = L.last, last.trimmingCharacters(in: .whitespaces).isEmpty { L.removeLast() }
+            L.append(nw)
+        }
+        note = L.joined(separator: "\n")
+        photos[i].dnote = nw
+        photos[i].desc = String(value.trimmingCharacters(in: .whitespacesAndNewlines).prefix(ItemData.descMax))
+    }
+    /// Remove a photo and the note line its description added.
+    public mutating func removePhoto(_ photoId: String) {
+        if let p = photos.first(where: { $0.id == photoId }), !p.dnote.isEmpty {
+            var L = note.components(separatedBy: "\n")
+            if let k = L.firstIndex(of: p.dnote) { L.remove(at: k); note = L.joined(separator: "\n") }
+        }
+        photos.removeAll { $0.id == photoId }
+    }
     enum CodingKeys: String, CodingKey { case ans, ansAt, ansBy, note, noteAt, noteBy, photos }
     public init(from d: Decoder) throws {
         let c = try d.container(keyedBy: CodingKeys.self)

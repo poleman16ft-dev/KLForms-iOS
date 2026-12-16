@@ -1,5 +1,8 @@
 # Changelog
 
+## v4.20.0 — 2026-12-16 02:10 CT
+- **Photo descriptions.** Each photo now has an "Add description" box under the picture. The text shows under the picture in the on-screen report and the PDF, and it is also added to the item's note (so it appears in the Notes summary). Editing or clearing the description updates that line in the note; removing the photo removes its line.
+
 ## v4.19.8 — 2026-12-11 19:40 CT
 - The **Notes summary** now starts with the form's **location** (the Location field), shown at the top without a label.
 

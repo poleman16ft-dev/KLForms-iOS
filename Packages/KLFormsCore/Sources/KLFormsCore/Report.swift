@@ -84,7 +84,7 @@ public enum Report {
                 }
                 if !d.note.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty { L.append("   Note: \(d.note)") }
                 if !d.photos.isEmpty {
-                    L.append("   Photos: " + d.photos.map { $0.ts + ($0.by.isEmpty ? "" : " by \($0.by)") + ($0.loc.isEmpty ? "" : " @ \($0.loc)") }.joined(separator: "; ") + " (see PDF)")
+                    L.append("   Photos: " + d.photos.map { $0.ts + ($0.by.isEmpty ? "" : " by \($0.by)") + ($0.loc.isEmpty ? "" : " @ \($0.loc)") + ($0.desc.isEmpty ? "" : " - \($0.desc)") }.joined(separator: "; ") + " (see PDF)")
                 }
             }
             L.append("")

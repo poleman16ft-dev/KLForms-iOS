@@ -102,7 +102,7 @@ enum PDFBuilder {
                         draw("Response: " + (d.ans.isEmpty ? "(none)" : d.ans), 10, indent: 14)
                     }
                     if !d.note.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty { draw("Note: " + d.note, 10, indent: 14) }
-                    for p in d.photos { if let ui = PhotoTools.image(fromDataURL: p.data) { drawImage(ui); draw(p.ts + (p.by.isEmpty ? "" : " by " + p.by), 8, color: .gray, indent: 14) } }
+                    for p in d.photos { if let ui = PhotoTools.image(fromDataURL: p.data) { drawImage(ui); draw(p.ts + (p.by.isEmpty ? "" : " by " + p.by), 8, color: .gray, indent: 14); if !p.desc.isEmpty { draw(p.desc, 9, indent: 14) } } }
                 }
                 for b in wxAt(f.tpl, sk + 1) { draw(Report.wxText(f, b), 9, color: .darkGray) }
             }

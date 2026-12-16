@@ -129,7 +129,8 @@ final class AppModel: ObservableObject {
         let p = Photo(data: url, w: Int(out.size.width), h: Int(out.size.height), ts: stampS(), by: myName, loc: loc)
         edit { $0.items[uid, default: ItemData()].photos.append(p) }
     }
-    func removePhoto(_ uid: String, _ id: String) { edit { $0.items[uid]?.photos.removeAll { $0.id == id } } }
+    func removePhoto(_ uid: String, _ id: String) { edit { $0.items[uid]?.removePhoto(id) } }
+    func setPhotoDesc(_ uid: String, _ id: String, _ v: String) { edit { $0.items[uid]?.setPhotoDesc(id, v) } }
 
     // MARK: weather
     func fetchWeather(_ uid: String) async {

@@ -147,6 +147,8 @@ struct FormScreen: View {
                                             .onTapGesture { viewing = p }
                                     }
                                     Text(p.ts).font(.system(size: 9)).foregroundColor(.secondary)
+                                    TextField("Add description", text: Binding(get: { m.form?.items[it.id]?.photos.first(where: { $0.id == p.id })?.desc ?? "" }, set: { m.setPhotoDesc(it.id, p.id, $0) }), axis: .vertical)
+                                        .font(.system(size: 11)).lineLimit(1...4).textFieldStyle(.roundedBorder).frame(width: 96)
                                     Button("Remove", role: .destructive) { m.removePhoto(it.id, p.id) }.font(.caption2)
                                 }
                             }

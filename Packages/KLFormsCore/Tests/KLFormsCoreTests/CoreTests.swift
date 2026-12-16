@@ -95,7 +95,7 @@ final class CoreTests: XCTestCase {
         f.items["a"]!.ans = "Yes"; f.items["a"]!.ansAt = "2026-12-06 10:00:00"; f.items["a"]!.ansBy = "Lou"
         f.items["a"]!.note = "ok"
         let r = Report.text(f, preparedBy: "Lou", now: "2026-12-06 10:05")
-        XCTAssertTrue(r.hasPrefix("SAMPLE\nGenerated 2026-12-06 10:05 (app v4.19.8)\nPrepared by Lou\nSummary: 1 Yes, 0 No, 4 unanswered, 1 note(s), 0 photo(s)"))
+        XCTAssertTrue(r.hasPrefix("SAMPLE\nGenerated 2026-12-06 10:05 (app v4.20.0)\nPrepared by Lou\nSummary: 1 Yes, 0 No, 4 unanswered, 1 note(s), 0 photo(s)"))
         XCTAssertTrue(r.contains("1.1 One?\n   Answer: Yes [2026-12-06 10:00:00 by Lou]\n   Note: ok"))
         XCTAssertTrue(r.contains("1.4 Four?\n   Response: (none)"))
         XCTAssertTrue(r.contains("Location: Yard"))
@@ -293,5 +293,22 @@ final class TitleTests: XCTestCase {
         XCTAssertEqual(f.title, "Already Sk-9")
         f.title = "Same"; f.info[0] = "X"; f.applyLocTitle(enabled: false)
         XCTAssertEqual(f.title, "Same")
+    }
+
+    func testPhotoDescription() {
+        var d = ItemData(); d.note = "my own note"
+        d.photos = [Photo(id: "p1", data: "x"), Photo(id: "p2", data: "y")]
+        d.setPhotoDesc("p1", "Cracked lead near panel 4")
+        d.setPhotoDesc("p2", "Loose bolt")
+        XCTAssertEqual(d.note, "my own note\n\u{1F4F7} Cracked lead near panel 4\n\u{1F4F7} Loose bolt")
+        d.setPhotoDesc("p1", "Cracked lead")
+        XCTAssertEqual(d.note, "my own note\n\u{1F4F7} Cracked lead\n\u{1F4F7} Loose bolt")
+        XCTAssertEqual(d.photos[0].desc, "Cracked lead")
+        d.note += "\nextra"
+        d.removePhoto("p2")
+        XCTAssertEqual(d.note, "my own note\n\u{1F4F7} Cracked lead\nextra")
+        XCTAssertEqual(d.photos.count, 1)
+        d.setPhotoDesc("p1", "")
+        XCTAssertEqual(d.note, "my own note\nextra")
     }
 }
