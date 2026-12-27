@@ -1,5 +1,8 @@
 # Changelog
 
+## v4.20.1 — 2026-12-27 09:30 CT
+- New look for the crown logo and app icon: the letters, blue color, glow and crown now match across all the KL apps. The icon background is now the same light gray as the others.
+
 ## v4.20.0 — 2026-12-16 02:10 CT
 - **Photo descriptions.** Each photo now has an "Add description" box under the picture. The text shows under the picture in the on-screen report and the PDF, and it is also added to the item's note (so it appears in the Notes summary). Editing or clearing the description updates that line in the note; removing the photo removes its line.
 
